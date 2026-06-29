@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="project2.css" />
+  <title>School Events Calendar</title>
+</head>
+<body>
+  <h1>MARANATHA UNIVERSITY LAGOS</h1>
+  <h2>SCHOOL EVENTS CALENDAR</h2>
+
+  <div class="calendar-container">
+    <div class="calendar-header">
+      <button id="prev">&#x25c0; Prev</button>
+      <div id="month-year"></div>
+      <button id="next">Next &#x25B6;</button>
+
+      <select id="monthselect">
+        <option value="0">January</option>
+        <option value="1">February</option>
+        <option value="2">March</option>
+        <option value="3">April</option>
+        <option value="4">May</option>
+        <option value="5">June</option>
+        <option value="6">July</option>
+        <option value="7">August</option>
+        <option value="8">September</option>
+        <option value="9">October</option>
+        <option value="10">November</option>
+        <option value="11">December</option>
+      </select>
+
+      <input type="number" id="yearinput" min="2000" max="2030" placeholder="Year" />
+    </div>
+
+    <div class="calendar-days">
+      <div class="day-name">SUN</div>
+      <div class="day-name">MON</div>
+      <div class="day-name">TUE</div>
+      <div class="day-name">WED</div>
+      <div class="day-name">THU</div>
+      <div class="day-name">FRI</div>
+      <div class="day-name">SAT</div>
+    </div>
+
+    <div id="calendar-days" class="calendar-days"></div>
+  </div>
+
+  <script src="school calander.js"></script>
+</body>
+</html>

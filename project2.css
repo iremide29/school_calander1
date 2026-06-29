@@ -1,0 +1,88 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f4f8;
+  color: #333;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2em;
+  color: #004080;
+  margin-bottom: 5px;
+}
+
+h2 {
+  font-size: 1.5em;
+  color: #0066cc;
+  margin-bottom: 20px;
+}
+
+.calendar-container {
+  display: inline-block;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.calendar-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.calendar-header button {
+  padding: 5px 10px;
+  background: #0066cc;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.calendar-header button:hover {
+  background: #004080;
+}
+
+.calendar-header select,
+.calendar-header input {
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.calendar-days {
+  display: grid;
+  grid-template-columns: repeat(7, 40px);
+  gap: 5px;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.day-name {
+  font-weight: bold;
+  color: #555;
+}
+
+#calendar-days div {
+  background: #e0e7ff;
+  padding: 10px 0;
+  border-radius: 4px;
+}
+
+#calendar-days div.today {
+  background: #ffcc00;
+  font-weight: bold;
+}
+
